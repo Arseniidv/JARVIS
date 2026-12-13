@@ -1,5 +1,6 @@
 
 """Trusted tool policy registry."""
+from __future__ import annotations
 
 from dataclasses import dataclass
 

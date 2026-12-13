@@ -1,4 +1,5 @@
 """Computer Control Layer — platform-agnostic computer operations."""
+from __future__ import annotations
 
 from tgbot.computer.service import ComputerControl, get_control
 

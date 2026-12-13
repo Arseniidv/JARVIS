@@ -5,6 +5,7 @@
 /job add once 18:30 say:текст        — один раз
 /job list|del <id>|run <id>
 """
+from __future__ import annotations
 
 import re
 import time

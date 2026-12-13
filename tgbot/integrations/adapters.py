@@ -1,4 +1,5 @@
 """Provider-neutral adapter factory and REST/GraphQL adapters."""
+from __future__ import annotations
 
 import json
 import ipaddress

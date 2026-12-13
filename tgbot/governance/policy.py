@@ -1,4 +1,5 @@
 """Action Policy Engine for concrete tool calls."""
+from __future__ import annotations
 
 from datetime import datetime, timezone
 from tgbot.governance.authority import AuthorityManager

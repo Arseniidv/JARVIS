@@ -1,4 +1,5 @@
 """Safe Self-Correction for temporary tool failures."""
+from __future__ import annotations
 
 from dataclasses import dataclass
 

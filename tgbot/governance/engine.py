@@ -1,4 +1,5 @@
 """Central Governance Engine."""
+from __future__ import annotations
 
 from tgbot.governance.audit import GOVERNANCE_AUDIT
 from tgbot.governance.approvals import APPROVAL_MANAGER

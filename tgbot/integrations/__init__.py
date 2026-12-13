@@ -1,4 +1,5 @@
 """Provider-neutral integration runtime."""
+from __future__ import annotations
 
 from tgbot.integrations.adapters import AdapterFactory, RESTAdapter
 from tgbot.integrations.connection import ConnectionManager

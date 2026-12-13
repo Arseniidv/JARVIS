@@ -1,4 +1,5 @@
 """Git и сборка проектов."""
+from __future__ import annotations
 
 import subprocess
 from tgbot.util import run, trunc

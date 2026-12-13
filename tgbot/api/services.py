@@ -1,4 +1,5 @@
 """Adapters exposing existing JARVIS modules through API services."""
+from __future__ import annotations
 
 from tgbot import conversations, knowledge
 from tgbot.bot import dispatch

@@ -1,4 +1,5 @@
 """Форум-группы: /voice, /topics, /bind, /unbind, /route."""
+from __future__ import annotations
 
 from tgbot.store import save_state, save_topics, save_routes, thread_id_by_name
 

@@ -1,4 +1,5 @@
 """Controlled tool execution through Governance."""
+from __future__ import annotations
 
 from tgbot.governance.contracts import GovernanceDecision
 

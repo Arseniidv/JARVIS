@@ -1,4 +1,5 @@
 """In-memory implementation of the provider-neutral tool registry."""
+from __future__ import annotations
 
 import asyncio
 from collections.abc import Iterable

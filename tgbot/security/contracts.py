@@ -1,4 +1,5 @@
 """Minimal Security Contract used before the full policy engine is implemented."""
+from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import datetime

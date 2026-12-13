@@ -1,4 +1,5 @@
 """Capability discovery and connection lookup."""
+from __future__ import annotations
 
 from tgbot.integrations.models import ConnectionStatus
 from tgbot.integrations.registry import IntegrationRegistry

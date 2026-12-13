@@ -1,4 +1,5 @@
 """Helpers for immutable domain collections."""
+from __future__ import annotations
 
 from collections.abc import Mapping
 from types import MappingProxyType

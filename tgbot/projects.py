@@ -6,6 +6,7 @@ per-file language/size, and derives a lightweight architecture summary
 from manifests and directory layout. Search is substring matching over
 indexed files with size caps — honest text search, not semantic.
 """
+from __future__ import annotations
 
 import json
 import os

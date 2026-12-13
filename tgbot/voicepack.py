@@ -3,6 +3,7 @@
 Готовые реплики по событиям: session.start, task.acknowledge,
 task.complete, task.error, input.required, resource.limit.
 """
+from __future__ import annotations
 
 import random
 from pathlib import Path

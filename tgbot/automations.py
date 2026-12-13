@@ -10,6 +10,7 @@ user's conversation + WS event), ``notify`` (WS event only) and
 A daemon scheduler ticks inside the API process; manual runs go through
 the same execution path. Every run is logged in ``automation_runs``.
 """
+from __future__ import annotations
 
 import json
 import sqlite3

@@ -1,4 +1,5 @@
 """Файлы и папки: resolve_path, cd/ls/cat/get/find (fuzzy), build."""
+from __future__ import annotations
 
 import os
 import re

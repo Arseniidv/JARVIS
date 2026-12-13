@@ -1,4 +1,5 @@
 """Напоминания: /remind, список, удаление, планировщик."""
+from __future__ import annotations
 
 import re
 import time

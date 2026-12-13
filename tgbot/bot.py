@@ -1,4 +1,5 @@
 """Dispatch команд и главный цикл long polling."""
+from __future__ import annotations
 
 import json
 import re

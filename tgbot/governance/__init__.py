@@ -1,4 +1,5 @@
 """Self-Governance contracts and runtime."""
+from __future__ import annotations
 
 from tgbot.governance.authority import AuthorityManager
 from tgbot.governance.audit import GOVERNANCE_AUDIT

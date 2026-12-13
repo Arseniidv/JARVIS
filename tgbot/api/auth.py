@@ -1,4 +1,5 @@
 """Telegram Mini App initData validation and signed API sessions."""
+from __future__ import annotations
 
 import base64
 import hashlib

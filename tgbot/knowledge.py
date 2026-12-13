@@ -7,6 +7,7 @@
 Граф знаний: сущности извлекаются из фактов (LLM-теги + ключевые слова),
 /graph рисует ASCII-граф и предлагает, что узнать дальше.
 """
+from __future__ import annotations
 
 import json
 import re

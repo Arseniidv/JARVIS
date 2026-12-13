@@ -4,6 +4,7 @@ One SQLite database (~/.cache/tg_jarvis.db) holds ``conversations`` and
 ``messages``. Every channel writes the same rows; ``channel`` records where a
 message originated without fragmenting history.
 """
+from __future__ import annotations
 
 import json
 import os

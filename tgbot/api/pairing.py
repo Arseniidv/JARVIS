@@ -5,6 +5,7 @@ code and sends it to the owner's Telegram chat → the user types the code
 into the desktop app → ``complete`` exchanges it for a normal revocable
 session. No long-lived secret ever lives on the client.
 """
+from __future__ import annotations
 
 import json
 import secrets

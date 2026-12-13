@@ -1,4 +1,5 @@
 """Единая актуальная модель самого JARVIS."""
+from __future__ import annotations
 
 from tgbot.charter import get_charter
 from tgbot.diagnostics import get_diagnostics

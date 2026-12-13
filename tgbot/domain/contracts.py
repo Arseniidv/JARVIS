@@ -1,4 +1,5 @@
 """Application contracts shared by Core and Automation."""
+from __future__ import annotations
 
 from typing import Protocol, runtime_checkable
 

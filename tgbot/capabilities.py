@@ -1,4 +1,5 @@
 """Capability Registry — программный реестр возможностей JARVIS."""
+from __future__ import annotations
 
 from copy import deepcopy
 

@@ -1,4 +1,5 @@
 """Connection and action approval management."""
+from __future__ import annotations
 
 import hashlib
 import json

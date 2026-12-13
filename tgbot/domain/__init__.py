@@ -1,4 +1,5 @@
 """Immutable domain models and application contracts for JARVIS V2.0."""
+from __future__ import annotations
 
 from tgbot.domain.contracts import RequestHandler
 from tgbot.domain.errors import JarvisError

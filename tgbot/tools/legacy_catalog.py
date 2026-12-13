@@ -1,5 +1,6 @@
 
 """Catalog publication for the existing legacy tool surface."""
+from __future__ import annotations
 
 from tgbot.domain.types import RiskLevel
 from tgbot.tools.contracts import RetryPolicy, ToolDefinition

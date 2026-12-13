@@ -1,5 +1,6 @@
 
 """Provider-neutral contracts for the Intelligence Core."""
+from __future__ import annotations
 
 from dataclasses import dataclass
 from typing import Mapping, Protocol, runtime_checkable

@@ -9,6 +9,7 @@ its liveness is implicit while the API process runs.
 Honesty rule: ``online`` is derived from ``last_seen`` freshness, never
 asserted. A device that stops heartbeating flips to ``offline``.
 """
+from __future__ import annotations
 
 import hashlib
 import json

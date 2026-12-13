@@ -1,4 +1,5 @@
 """In-memory governance decision audit."""
+from __future__ import annotations
 
 from datetime import datetime, timezone
 import hashlib

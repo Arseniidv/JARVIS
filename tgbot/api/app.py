@@ -1,4 +1,5 @@
 """FastAPI application for server deployment."""
+from __future__ import annotations
 
 import asyncio
 import json

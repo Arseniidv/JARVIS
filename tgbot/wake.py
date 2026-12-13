@@ -5,6 +5,7 @@ pmset -g log (~10 сек). DarkWake (технические пробуждени
 длится секунды и возвращает систему в сон: тогда sleeptime > waketime —
 отсекаем паузой SETTLE и повторной проверкой.
 """
+from __future__ import annotations
 
 import re
 import time

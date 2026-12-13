@@ -1,4 +1,5 @@
 """API configuration from environment and existing JARVIS config."""
+from __future__ import annotations
 
 import os
 from dataclasses import dataclass

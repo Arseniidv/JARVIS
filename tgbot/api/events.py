@@ -4,6 +4,7 @@ Channels publish events; connected sockets for the same canonical user
 receive them. Events are best-effort realtime notifications — REST stays
 the source of truth, so a dropped event never loses data.
 """
+from __future__ import annotations
 
 import asyncio
 import json

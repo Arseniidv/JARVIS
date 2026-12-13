@@ -1,4 +1,5 @@
 """Per-user persistent state for the HTTP API."""
+from __future__ import annotations
 
 import hashlib
 from pathlib import Path

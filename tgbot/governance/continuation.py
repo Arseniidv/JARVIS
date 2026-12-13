@@ -11,6 +11,7 @@ approval atomically (single execution, expiry enforced).
 The original command text is never re-interpreted: the stored arguments
 are what gets executed.
 """
+from __future__ import annotations
 
 import json
 
