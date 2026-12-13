@@ -1,0 +1,17 @@
+services:
+  jarvis-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      TELEGRAM_BOT_TOKEN: "${TELEGRAM_BOT_TOKEN}"
+      JARVIS_API_SESSION_SECRET: "${JARVIS_API_SESSION_SECRET}"
+      JARVIS_API_ALLOWED_ORIGINS: "${JARVIS_API_ALLOWED_ORIGINS:-}"
+      JARVIS_API_DB_PATH: "/data/jarvis-api.db"
+      JARVIS_API_STATE_ROOT: "/data/users"
+    volumes:
+      - jarvis-api-data:/data
+    restart: unless-stopped
+
+volumes:
+  jarvis-api-data:
