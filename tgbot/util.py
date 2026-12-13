@@ -1,4 +1,5 @@
 """Общие хелперы."""
+from __future__ import annotations
 
 import subprocess
 from tgbot.config import MAX_TEXT

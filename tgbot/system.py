@@ -1,4 +1,5 @@
 """Системные команды: память, диск, CPU, cleanup, notify + сбор статистики."""
+from __future__ import annotations
 
 import json
 import os

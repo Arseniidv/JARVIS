@@ -4,6 +4,7 @@ suggestions(text, state) → строка с вариантами или None.
 Смотрит на исходный запрос (команду или NL-интент) и предлагает
 логичное продолжение диалога.
 """
+from __future__ import annotations
 
 import re
 

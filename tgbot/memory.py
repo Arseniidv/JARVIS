@@ -5,6 +5,7 @@
 /memory            — показать что помнит
 /graph             — карта знаний + suggestions
 """
+from __future__ import annotations
 
 from tgbot import knowledge
 

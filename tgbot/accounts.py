@@ -5,6 +5,7 @@ canonical id is the owner's Telegram user id; the ``user_links`` table keeps
 the mapping explicit so future channels/providers can link accounts without
 changing call sites.
 """
+from __future__ import annotations
 
 import os
 import sqlite3

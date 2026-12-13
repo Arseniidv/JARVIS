@@ -1,4 +1,5 @@
 """Документы: скачать из Telegram → извлечь текст → LLM-саммари."""
+from __future__ import annotations
 
 import urllib.request
 import uuid

@@ -2,6 +2,7 @@
 
 /alerts — статус, /alerts off|on, /alerts disk 15, /alerts mem 85, /alerts battery off
 """
+from __future__ import annotations
 
 import re
 import time

@@ -1,4 +1,5 @@
 """Self-Diagnostics — проверка реального состояния JARVIS."""
+from __future__ import annotations
 
 from datetime import datetime
 import os

@@ -1,4 +1,5 @@
 """Персистентное состояние: workdir/voice, топики форума, правила маршрутов, напоминания."""
+from __future__ import annotations
 
 import json
 from pathlib import Path

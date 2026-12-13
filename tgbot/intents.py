@@ -1,4 +1,5 @@
 """Natural-language intents: распознавание намерений в обычном тексте."""
+from __future__ import annotations
 
 import re
 from datetime import datetime

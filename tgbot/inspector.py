@@ -1,4 +1,5 @@
 """System Inspector — реальная самодиагностика JARVIS."""
+from __future__ import annotations
 
 from datetime import datetime
 import importlib.util

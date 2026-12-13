@@ -5,6 +5,7 @@ spec — что выполнить при подтверждении:
   {"type": "shell", "cmd": [...], "cwd": str}
   {"type": "report", "which": "mem|disk|..."}
 """
+from __future__ import annotations
 
 import time
 import uuid

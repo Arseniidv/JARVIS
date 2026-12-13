@@ -1,4 +1,5 @@
 """Telegram Bot API: запросы, отправка сообщений/файлов/голоса, callback-кнопки."""
+from __future__ import annotations
 
 import json
 import re
