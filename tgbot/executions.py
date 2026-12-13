@@ -8,6 +8,8 @@ This manager observes and records; it does not replace Governance
 (decisions) or the executor (side effects).
 """
 
+from __future__ import annotations
+
 import hashlib
 import json
 import sqlite3
